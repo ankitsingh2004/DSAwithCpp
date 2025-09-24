@@ -1,0 +1,8 @@
+DS- visited set , priority_queue<pair> , unordered_map
+- insert the pair of -1 src in the pq;
+- one by one remiove the root element of the pq
+if the root element is already visited then we will just continue 
+- we mark the root visited 
+- we store the weight of the pair in the ans
+- update the mapping 
+- go to the every neighbour of the current element , and only add those which are non visited and have a better weight proposition 
